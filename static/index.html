@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>English Blank Practice</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <h1>English Blank Practice</h1>
+            <p id="providerStatus">Provider 확인 중...</p>
+          </div>
+          <nav class="top-actions" aria-label="Primary actions">
+            <a class="help-link" href="/help" target="_blank" rel="noopener">사용설명서</a>
+            <button id="resetButton" type="button">Reset</button>
+          </nav>
+        </header>
+
+        <section class="status-band">
+          <div>
+            <span>Level</span>
+            <strong id="levelStatus">-</strong>
+          </div>
+          <div>
+            <span>Streak</span>
+            <strong id="streakStatus">-</strong>
+          </div>
+          <div>
+            <span>Progress gate</span>
+            <strong id="blockStatus">-</strong>
+          </div>
+          <div>
+            <span>Answer results</span>
+            <strong id="accuracyStatus">-</strong>
+          </div>
+        </section>
+
+        <div class="grid">
+          <section class="panel input-panel">
+            <label for="koreanInput">Korean sentence</label>
+            <textarea id="koreanInput" placeholder="예: 나는 매일 영어를 연습해야 해."></textarea>
+            <button id="generateButton" type="button">Make blank</button>
+          </section>
+
+          <section class="panel output-panel">
+            <label for="partialOutput">Partial English sentence</label>
+            <output id="partialOutput">아직 문제가 없습니다.</output>
+            <span id="focusOutput" class="focus"></span>
+          </section>
+
+          <section class="panel input-panel">
+            <label for="answerInput">Your answer</label>
+            <input id="answerInput" type="text" placeholder="빈칸에 들어갈 영어를 입력" />
+            <button id="checkButton" type="button" disabled>Check answer</button>
+          </section>
+
+          <section class="panel output-panel result-panel">
+            <label for="resultOutput">Explanation</label>
+            <output id="resultOutput">답을 입력하면 해설이 여기에 표시됩니다.</output>
+          </section>
+        </div>
+
+        <section class="history-panel">
+          <div class="history-heading">
+            <h2>Answer history</h2>
+            <p id="levelDescription">진도 정보를 불러오는 중...</p>
+          </div>
+          <div id="historyList" class="history-list"></div>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

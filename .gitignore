@@ -1,0 +1,13 @@
+.env
+data/
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local planning and review notes
+code_review*.md
+english_blank_practice_*_criteria.md
+english_blank_practice_language_learning_adjustments.md
+ai_question_practice_room_codex_requirements_20260628.md
+개인 영어 학습 시스템/
